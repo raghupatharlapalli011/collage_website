@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Outfit", serif;
+    font-optical-sizing: auto;
+    font-weight:weight;
+    font-style: normal;
+}
+.body{
+    
+}
+.header{
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(59, 206, 172,0.2),rgba(0, 166, 251,0.5)),url(images/banner.png);
+    background-size: cover;
+    position: relative;
+    background-position: center;
+}
+nav{
+    display: flex;
+    padding: 2px 6px;
+    justify-content: space-between;
+    align-items: center;
+}
+.content link{
+    flex: 1;
+    text-align: center;
+}
+.content ul li{
+    position: relative;
+    display: inline-block;
+    padding: 2px 6px;
+}
+.content ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-family: "Outfit", serif;
+    font-optical-sizing: auto;
+    font-weight:weight;
+    font-style: normal;
+}
+.content ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background-color: #f44336;
+    display: block;
+    margin: auto;
+    transition: 0.7s;}
+.content ul li:hover::after{
+    width: 100%;
+}
+.text{
+    text-align: center;
+    color:rgb(255, 0, 110);
+    justify-content: center;
+    position: absolute;
+    width: 100%;
+    margin-top: 245px;
+}
+.text h1{
+    font-size: 50px;
+    font-family: "Outfit", serif;
+    font-optical-sizing: auto;
+    font-weight:weight;
+    font-style: normal;
+}
+.text p{
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: black;
+}
+.btn{
+    display: inline-flex;
+    padding: 10px 10px;
+    border: 1px solid #fff;
+    color: #fff;
+    background: transparent;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+.btn:hover{
+   border: 1px solid rgb(170, 204, 0);
+   background-color: rgb(170, 204, 0);
+   transition: 0.8s;
+}
+.course{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+    font-family: "Outfit", serif;
+    font-optical-sizing: auto;
+    font-weight:weight;
+    font-style: normal;
+    text-transform: capitalize;
+}
+.course h1{
+    font-size: 25px;
+}
+.course p{
+    font-size: 14px;
+    padding:10px;
+}
+.columen{
+   display: flex;
+   margin-top: 5%;
+   justify-content: space-between;
+   text-transform: capitalize;
+}
+.course-col{
+    border-radius: 10px;
+    background-color:rgb(255, 179, 198);
+    margin-bottom: 5%;
+    padding: 10px;
+    margin-right: 15px;
+}
+.course-col:hover{
+    background-color: transparent;
+    border: 1px solid rgb(0, 180, 216);
+    color: rgb(0, 180, 216);
+    transition: 0.8s;
+}
+.campus{
+    text-transform: capitalize;
+    text-align: center;
+    justify-content: space-between;
+    font-family: "Outfit", serif;
+    font-optical-sizing: auto;
+    font-weight:weight;
+    font-style: normal;
+    text-transform: capitalize;
+    margin-bottom: 5%;
+    width: 80%;
+    margin: auto;
+}
+.campus-col{
+    border-radius: 10px;
+    position: relative;
+    margin-bottom: 5%;
+    overflow: hidden;
+    margin-right: 20px;
+}
+.campus-col img{
+    width: 100%;
+}
+.layer{
+    height: 100%;
+    width: 100%; 
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.5s;
+}
+.layer:hover{
+    background-color:rgba(255, 175, 204,0.5);
+}
+.layer h2{
+    font-size: 20px;
+    color: #fff;
+    font-family: "Outfit", serif;
+    font-optical-sizing: auto;
+    font-weight:weight;
+    font-style: normal;
+    text-transform: capitalize;
+    bottom:0;
+    right: 0;
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+}
+.layer:hover h2{
+ right: 25%;
+  bottom: 50%;
+  opacity: 1;
+}
+.facilities{
+    text-transform: capitalize;
+    text-align: center;
+    justify-content: space-between;
+    font-family: "Outfit", serif;
+    font-optical-sizing: auto;
+    font-weight:weight;
+    font-style: normal;
+    text-transform: capitalize;
+    margin-bottom: 5%;
+    width: 80%;
+    margin: auto;
+}
+.facilities-col{
+    border-radius: 10px;
+    position: relative;
+    margin-bottom: 5%;
+    overflow: hidden;
+    margin-right: 20px;
+}
+.facilities-col img{
+    width: 100%;
+}
+.test{
+   width: 80%;
+   text-align: center;
+   margin:auto;
+   padding-top: 50px;
+
+}
